@@ -1,0 +1,14 @@
+{
+  "name": "collaborative-cursors-edtech",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/course-cursor-service.ts",
+    "test": "node --experimental-strip-types src/course-cursor-service.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
